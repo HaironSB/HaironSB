@@ -1,8 +1,8 @@
-<h1 align="left">Olá👋</h1>
+<h1 align="left">Olá</h1>
 
 ###
 
-<p align="left">Desenvolvedor em formação em Análise e Desenvolvimento de Sistemas, apaixonado por tecnologia e criação de jogos. Sempre buscando aprender mais e construir projetos cada vez mais íncriveis.</p>
+<p align="left">tecnologia e criação de jogos.</p>
 
 ###
 
